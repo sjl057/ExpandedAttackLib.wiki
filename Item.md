@@ -24,9 +24,9 @@ This page contains every new property and function added to item.lua.
 * ``getBoltCount()``: returns ``bolt_count``
 * ``getBoltSpeed()``: returns ``bolt_speed``
 * ``getBoltOffset()``: returns ``bolt_offset``
+* ``getBoltCriticalBonus()``: returns ``critical_bonus``
 
 ### Weapons Only
-* ``getBoltCriticalBonus()``: returns ``critical_bonus``
 * ``getBoltBoltAcceleration()``: returns ``bolt_accel``
 * ``getBoltTarget()``: returns ``bolt_target``
 * ``getBoltMissThreshold()``: returns ``-5`` if nil, ``bolt_miss_threshold`` otherwise
