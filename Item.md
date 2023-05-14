@@ -1,5 +1,3 @@
-# Item
-
 This page contains every new property and function added to item.lua.
 
 ## Properties
