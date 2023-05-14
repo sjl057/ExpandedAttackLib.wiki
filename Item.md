@@ -1,6 +1,6 @@
 This page contains every new property and function added to item.lua.
 
-## Properties
+# Properties
 
 ### Weapons and Armors
 * ``bolt_count``: Determines the amount of bolts, or bars, this item adds to a battler's total bolts. Default value is 1 for weapons, 0 for armors. This should always be an integer. 
@@ -18,7 +18,7 @@ This page contains every new property and function added to item.lua.
 * ``multibolt_variance``: A table value that adds randomness to every bolt following the first. The first value is how far left the bolt can deviate, and the second is how far right it can deviate.
 * ``max_points``: In most situations, you should leave this alone. Determines the max points of a multibolt weapon. Default value is ``critical_threshold * 3.5``.
 
-## Getters
+# Getters
 
 ### Weapons and Armors
 * ``getBoltCount()``: returns ``bolt_count``
@@ -38,7 +38,7 @@ This page contains every new property and function added to item.lua.
 ### Other
 * ``getMaxPoints()``: returns ``critical_threshold * 3.5`` if nil, ``max_points`` otherwise
 
-## Callbacks
+# Callbacks
 
 ### Functions
 
