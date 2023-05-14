@@ -50,7 +50,7 @@ This page contains every new property and function added to item.lua.
 
 #### Multibolt Only
 * ``evaluateHit(battler, close)``: Called when a bolt is hit. Depending on how close the bolt is to the crit box, a higher score is added. Must return an integer.
-* ``checkAttackEnd(battler, score, bolts, close)``: Checks if all of the bolts in a lane are gone. If they are, ``evaluateScore`` is called. Must return score.
+* ``checkAttackEnd(battler, score, bolts, close)``: Called via ``onHit``. Checks if all of the bolts in a lane are gone. If they are, ``evaluateScore`` is called. Must return score.
 * ``evaluateScore(battler, score, bolts, close)``: Called via ``checkAttackEnd``. Returns a score based on total points.
 
 ### Arguments
