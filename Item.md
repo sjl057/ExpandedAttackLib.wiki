@@ -15,7 +15,7 @@ This page contains every new property and function added to item.lua.
 
 ### Multibolt Weapons Only
 * ``critical_threshold``: Determines the score leniency for a crit. Higher values mean it's harder to get a crit. Default value is 30.
-* ``multibolt_variance``: A table value that adds randomness to every bolt following the first. The first value is how far left the bolt can deviate, and the second is how far right it can deviate.
+* ``multibolt_variance``: A table value that adds randomness to every bolt following the first. The first value is how far left the bolt can deviate, and the second is how far right it can deviate. Values should be positive. ***This feature may not work properly.***
 * ``max_points``: In most situations, you should leave this alone. Determines the max points of a multibolt weapon. Default value is ``critical_threshold * 3.5``.
 
 # Getters
