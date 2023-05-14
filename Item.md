@@ -34,8 +34,6 @@ This page contains every new property and function added to item.lua.
 ### Multibolt Weapons Only
 * ``getCriticalThreshold()``: returns ``critical_threshold``
 * ``getMultiboltVariance()``: returns ``multibolt_variance``
-
-### Other
 * ``getMaxPoints()``: returns ``critical_threshold * 3.5`` if nil, ``max_points`` otherwise
 
 # Callbacks
