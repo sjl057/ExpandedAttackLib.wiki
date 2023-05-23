@@ -44,13 +44,12 @@ This page contains every new property and function added to item.lua.
 * ``onHit(battler, score, bolts, close)``: Handles what a bolt should do when it's hit. Called for every equip. Must return score.
 * ``onWeaponMiss(battler, score, bolts, close)``: Weapons only. Called at the same time as ``onArmorMiss``. Handles what a bolt should do when it's missed. Must return score.
 * ``onArmorMiss(battler, score, bolts, close)``: Armors only, empty by default, Called at the same time as ``onWeaponMiss``. Handles what a bolt should do when it's missed. Must return score.
-* ``onAttack(battler, score, bolts, close)``: Weapon only. Called when all bolts are removed. Returns ``evaluateScore()``
 * ``onDamage(action, battler, enemy, score, bolts, close)``: Weapon only. Called when a battler attacks.
 * ``onBoltBurst(battler, score, bolts, close)``: Called via ``onHit``. Handles audiovisual effects for a bolt as it bursts and gets removed.
 
 #### Multibolt Only
 * ``evaluateHit(battler, close)``: Called when a bolt is hit. Depending on how close the bolt is to the crit box, a higher score is added. Must return an integer.
-* ``checkAttackEnd(battler, score, bolts, close)``: Called via ``onHit``. Checks if all of the bolts in a lane are gone and sets the attackbox's attacked property to true, causing the battler to attack. Must return ``onAttack``.
+* ``checkAttackEnd(battler, score, bolts, close)``: Called via ``onHit``. Checks if all of the bolts in a lane are gone. If they are, ``evaluateScore`` is called. Must return score.
 * ``evaluateScore(battler, score, bolts, close)``: Called via ``onAttack``. Returns a score based on total points.
 
 ### Arguments
